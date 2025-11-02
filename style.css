@@ -1,0 +1,410 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-size: 62.5%;
+  font-family: "Onest", sans-serif;
+}
+
+/* ----- Gobal Style Here ----- */
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.cus_padding {
+  padding: 3rem 0 0 0;
+}
+
+.common_title {
+  text-align: center;
+}
+
+.common_title h1 {
+  font-size: 2.2rem;
+  color: rgb(63, 63, 63);
+}
+
+.common_title p {
+  font-size: 0.8rem;
+  color: rgb(135, 135, 135);
+  margin-top: 0.3rem;
+}
+
+/* ----- Header Style Here ----- */
+#head {
+  height: 12vh;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+#head_title {
+  font-size: 2rem;
+  color: white;
+}
+
+.navbar {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav_links {
+  font-size: 1.2rem;
+  color: white;
+  font-weight: 300;
+  position: relative;
+}
+
+.nav_links::before {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background-color: orangered;
+}
+
+.nav_links:hover::before {
+  width: 100%;
+  background-color: orangered;
+  transition: all 0.5s;
+}
+
+.toggle i{
+  font-size: 1.5rem;
+  color: white;
+}
+
+.toggle {
+  display: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+  z-index: 1000;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.toggle:hover {
+  color: orangered;
+  transform: scale(1.1);
+}
+
+/* ----- Home Section Here ----- */
+
+#home {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+#home img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.5);
+}
+
+#home .container {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home_content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+}
+
+.home_content h1 {
+  font-size: 4rem;
+}
+
+.home_content p {
+  width: 60%;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 300;
+  margin: 1rem 0;
+  line-height: 1.4rem;
+}
+
+.btn {
+  margin-top: 1rem;
+}
+
+.btn a {
+  display: inline;
+  border: 1px solid white;
+  padding: 1rem 3rem;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.btn a:hover {
+  background: orangered;
+  transition: all 1s;
+}
+
+/* ----- Courses Style Here ----- */
+
+.course_card_box {
+  display: flex;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.card {
+  padding: 2rem 1rem;
+  text-align: center;
+  background-color: rgb(241, 225, 219);
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  color: rgb(63, 63, 63);
+}
+
+.card p {
+  font-size: 0.8rem;
+  margin-top: 0.2rem;
+  color: #898888;
+}
+
+/* ----- Campus Section Here ----- */
+
+.campus_box {
+  display: flex;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.campus_img {
+  flex: 1 0 0;
+  height: 450px;
+  position: relative;
+}
+
+.campus_img img {
+  width: 100%;
+  height: 100%;
+}
+
+.layer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  background: rgba(255, 68, 0, 0.4);
+  color: white;
+  font-size: 1.2rem;
+  overflow: hidden;
+  transition: height 0.5s ease;
+}
+
+.layer h1 {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.5s ease 0.2s;
+}
+
+.campus_img:hover .layer {
+  height: 100%;
+}
+
+.campus_img:hover .layer h1 {
+  opacity: 1;
+}
+
+/* ----- Contact Section ----- */
+#contact .container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: url(/images/contact.jpg) center/cover fixed;
+  height: 90vh;
+  margin-top: 4rem;
+  overflow: hidden;
+  color:white
+}
+
+#contact .container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1;
+}
+
+#contact .container * {
+  position: relative;
+  z-index: 2; 
+}
+
+#contact .container h1{
+  font-size: 1.5rem;
+}
+
+#contact .container .btn{
+  margin-top: 2rem;
+}
+
+/* ----- Footer Style Here ----- */
+
+footer{
+  text-align: center;
+  padding: 3rem 0 2rem 0;
+}
+
+footer h3{
+  font-size: 1.4rem;
+  color: rgb(64, 64, 64);
+}
+
+footer p{
+  font-size: .9rem;
+  color: #898888;
+}
+
+.social_icons{
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.social_icons i{
+color: orangered;
+}
+
+/* Show toggle button only on mobile */
+@media (max-width: 768px) {
+  #head{
+    padding:0 1rem;
+  }
+  
+  .toggle {
+    display: block;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.9);
+    position: absolute;
+    top: 12vh;
+    left: 0;
+    width: 100%;
+    padding: 1rem 0;
+    text-align: center;
+    transition: all 0.4s ease;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .nav_links {
+    padding: 0.8rem 0;
+    font-size: 1rem;
+  }
+
+  /* Animate icon change */
+  .toggle.active i {
+    transform: rotate(180deg);
+    color: orangered;
+  }
+}
+
+
+ 
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+ 
+  #head_title {
+    font-size: 1.6rem;
+  }
+
+  .nav_links {
+    font-size: 1rem;
+  }
+
+  .home_content h1 {
+    font-size: 2.2rem; text-align: center;
+  }
+
+  .home_content p {
+    width: 90%;
+    font-size: 0.85rem;
+  }
+
+  .btn a {
+    padding: 0.8rem 2rem;
+    font-size: 0.85rem;
+  }
+
+  .course_card_box,
+  .campus_box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card{
+    width: 90%;
+  }
+
+  .campus_img {
+    width: 90%;
+    object-fit: cover;
+    height: 50%;
+  }
+
+  #contact .container {
+    height: auto;
+    padding: 4rem 1rem;
+  }
+
+  #contact .container h1 {
+    font-size: 1.2rem;
+  }
+
+  footer h3 {
+    font-size: 1.2rem;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+  }
+}
